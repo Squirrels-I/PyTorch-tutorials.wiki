@@ -17,3 +17,8 @@ This page provides a quick overview of data handling, modeling, and saving using
 [Link 1](https://pytorch.org/tutorials/beginner/basics/transforms_tutorial.html)
 
 [Link 2](https://pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html)
+
+## Automatic Differentiation with `torch.autograd`
+
+[Link](https://pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html)
+
